@@ -1,0 +1,22 @@
+# Gradle & Android Studio
+.gradle/
+build/
+app/build/
+.idea/
+*.iml
+local.properties
+
+# Keystores & Secrets (NEVER commit)
+*.jks
+*.keystore
+*.p12
+google-services.json
+client_secret*.json
+.env
+.env.*
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
+captures/

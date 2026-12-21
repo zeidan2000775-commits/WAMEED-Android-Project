@@ -1,0 +1,32 @@
+/* ==========================================================================
+   WAMEED — Offline Resilience Fallback CSS
+   Ensures core layout, Midnight Navy / Antique Gold palette, flex/grid,
+   and bottom dock stay intact even if external CDN stylesheets are unreachable
+   on a cold offline launch in Android.
+   ========================================================================== */
+
+html, body {
+  background-color: #090C12;
+  color: #EFECE6;
+  font-family: 'IBM Plex Sans Arabic', 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  margin: 0;
+  padding: 0;
+  direction: rtl;
+}
+
+.hidden { display: none !important; }
+.flex { display: flex; }
+.inline-flex { display: inline-flex; }
+.grid { display: grid; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.justify-center { justify-content: center; }
+.w-full { width: 100%; }
+.h-full { height: 100%; }
+.fixed { position: fixed; }
+.relative { position: relative; }
+.inset-0 { top: 0; right: 0; bottom: 0; left: 0; }
+.overflow-hidden { overflow: hidden; }
+.rounded-full { border-radius: 9999px; }
+.text-center { text-align: center; }
+.cursor-pointer { cursor: pointer; }

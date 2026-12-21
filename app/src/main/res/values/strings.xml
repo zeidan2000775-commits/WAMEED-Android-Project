@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WAMEED</string>
+    <string name="back_press_again_to_exit">Press back again to exit WAMEED</string>
+    <string name="pip_not_supported">Picture-in-Picture is not supported on this device</string>
+    <string name="oauth_missing_client_id">Configure OAuth Client ID in Settings or local.properties first</string>
+    <string name="backup_saved">Backup saved successfully</string>
+    <string name="backup_restored">Backup restored successfully</string>
+    <string name="takeout_imported">YouTube Takeout imported successfully</string>
+    <string name="shortcut_search_short">Search</string>
+    <string name="shortcut_search_long">Quick Search in WAMEED</string>
+    <string name="shortcut_subs_short">Subscriptions</string>
+    <string name="shortcut_subs_long">Open Subscriptions</string>
+    <string name="shortcut_library_short">Library</string>
+    <string name="shortcut_library_long">Library &amp; Local History</string>
+    <string name="share_video_chooser">Share video via</string>
+</resources>

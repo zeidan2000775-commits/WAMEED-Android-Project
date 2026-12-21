@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">وَمِيض</string>
+    <string name="back_press_again_to_exit">اضغط رجوع مرة أخرى للخروج من وَمِيض</string>
+    <string name="pip_not_supported">وضع صورة داخل صورة غير مدعوم على هذا الجهاز</string>
+    <string name="oauth_missing_client_id">أضف Google OAuth Client ID أولاً في الإعدادات أو local.properties</string>
+    <string name="backup_saved">تم حفظ النسخة الاحتياطية بنجاح</string>
+    <string name="backup_restored">تمت استعادة النسخة الاحتياطية بنجاح</string>
+    <string name="takeout_imported">تم استيراد بيانات YouTube Takeout بنجاح</string>
+    <string name="shortcut_search_short">بحث سريع</string>
+    <string name="shortcut_search_long">البحث المباشر في وَمِيض</string>
+    <string name="shortcut_subs_short">الاشتراكات</string>
+    <string name="shortcut_subs_long">فتح قنوات الاشتراكات</string>
+    <string name="shortcut_library_short">المكتبة</string>
+    <string name="shortcut_library_long">المكتبة وسجل المشاهدة</string>
+    <string name="share_video_chooser">مشاركة الفيديو عبر</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- WAMEED Official Brand Palette -->
+    <color name="wameed_navy_primary">#162238</color>
+    <color name="wameed_navy_deep">#090C12</color>
+    <color name="wameed_navy_surface">#152236</color>
+    <color name="wameed_slate_indigo">#2B3B55</color>
+    <color name="wameed_gold_primary">#B8965A</color>
+    <color name="wameed_gold_highlight">#C9A96E</color>
+    <color name="wameed_bronze_muted">#7D6342</color>
+    <color name="wameed_sandstone">#C8BFA8</color>
+    <color name="wameed_light_base">#F7F5F0</color>
+</resources>

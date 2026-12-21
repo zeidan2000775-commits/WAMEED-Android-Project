@@ -1,0 +1,15 @@
+# Copy this file to local.properties (which is gitignored) and fill in your values.
+# sdk.dir=/path/to/Android/Sdk
+
+# YouTube Data API v3 Key (Restrict in Google Cloud Console to Android app com.wameed.app + SHA-1 + YouTube Data API v3)
+WAMEED_YT_API_KEY=
+
+# Google OAuth 2.0 Android Client ID (from Google Cloud Console -> Credentials -> OAuth 2.0 Client ID -> Android)
+WAMEED_OAUTH_CLIENT_ID=
+WAMEED_OAUTH_REDIRECT_SCHEME=com.wameed.app
+
+# Optional Release Signing (for local release APK / AAB builds)
+WAMEED_KEYSTORE_PATH=
+WAMEED_KEYSTORE_PASSWORD=
+WAMEED_KEY_ALIAS=
+WAMEED_KEY_PASSWORD=
